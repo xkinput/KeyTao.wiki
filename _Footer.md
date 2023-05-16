@@ -1,1 +1,1 @@
-使用[星空键道](https://github.com/xkinput/Rime_JD)编写
+使用[星空键道](https://github.com/xkinput/Rime_JD)配方编写
